@@ -16,7 +16,7 @@ Explore key satisfaction drivers, filter passenger segments, and review our Mach
 @st.cache_data
 def load_data():
     import os
-return pd.read_csv(os.path.join(os.path.dirname(__file__), "cleaned_flights.csv"))
+    return pd.read_csv(os.path.join(os.path.dirname(__file__), "cleaned_flights.csv"))
 
 df = load_data()
 
