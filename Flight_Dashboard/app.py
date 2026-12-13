@@ -15,7 +15,8 @@ Explore key satisfaction drivers, filter passenger segments, and review our Mach
 # Load Spark-processed dataset
 @st.cache_data
 def load_data():
-    return pd.read_csv("cleaned_flights.csv")
+    import os
+return pd.read_csv(os.path.join(os.path.dirname(__file__), "cleaned_flights.csv"))
 
 df = load_data()
 
